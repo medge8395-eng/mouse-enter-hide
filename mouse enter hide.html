@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>mouse enter</title>
+<script src="jquery.js"></script>
+<script>
+$(document).ready(function(){
+$('body').mouseenter(function(){
+$(".para").hide();
+});
+$('body').mouseleave(function(){
+$(".para").show();
+});
+});
+</script>
+</head>
+<body bgcolor="silver">
+<p class="para"> <u>THIS IS PARAGRAPH</u></p>
+<h1 class="para"><marquee> THIS IS HEADING TAG</marquee></h1>
+<h3><li><mark>move curser anywhere on screen<mark></li></h3>
+</body>
+</html>
